@@ -18,6 +18,8 @@ RTMPacksManager_Hrは、Minecraftの`mods`フォルダーにあるRTM関連フ�
 - パック情報のJSONエクスポート
 - エクスポートした情報を使った導入状況の確認
 
+<img width="1917" height="999" alt="image" src="https://github.com/user-attachments/assets/65459095-f89e-4eb5-b8d3-b8ecc7bc7e2e" />
+
 ## 動作環境
 
 - OS：Windows
